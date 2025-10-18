@@ -1,181 +1,22 @@
-/* ALL COMMON CSS START */
-*{
-    margin: 0;
-    padding: 0;
-}
-a{
-    text-decoration: none;
-    display: inline-block;
-}
-ul,ol{
-    list-style-type: none;
-}
-/* cursor//////////////////// */
-
-/* cursor////////////// */
-h1,h2,h3,h4,h5,h6{
-    margin: 0;
-    padding: 0;
-    line-height: 0.8;
-}
-.conTainer{
-    width: 1320px;
-    margin: 0 auto;
-    height: 30px;
-}
-/* ALL COMMON CSS END */
-
-/* headerPertStar */
-#HeaderPert{
-    background: black ;
-    padding: 50px 0;
-}
-/* headerPertEnd */
-.naVber{
-    display: flex;
-justify-content: space-between;
-align-items: center;
-}
-.loGo a img{
-    size: 20px;
-}
-.mAnu ul li{
-    display: inline-block;
-    padding-left: 20px;
-    text-transform: uppercase;
-    font-size: 15px;
-}
-.mAnu ul li a{
-    color: white;
- font-family: "Source Sans 3", sans-serif;
-} 
-.mAnu ul li a:hover {
-    background: white;
-    color: black;
-    transition: all 0.5s ease;
-    border-radius: 5px;
-    font-size: 25px;
-    font-family: "Handlee", cursive;
-}
-.search a{
-    border: 2px solid white;
-    color: white;
-    padding: 10px 30px;
-    border-radius: 10px;
-    font-size: 15px
-    font-family: "Playfair Display", serif;
-}
-.search a:hover {
-    padding: 7px 20px;
-    background:white;
-    color: black;
-    transition: all 0.4s ease;
-    font-size: 20px;
-    border: 2px solid black;
-    font-family: "Handlee", cursive;
-}
-.search i{
-    color: white;
-    border-radius: 10px;
-    font-size: 15px
-}
-.search i:hover{
-    color:black;
-    padding: 10px 10px;
-    transition: all 0.4s;
-    font-size:15px;
-    padding: 10px 30px;
-}
-/* banner part start /////////////////////////////// */
-#bannErpart {
-    background: url(../image/pexels-mlkbnl-7470497.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    height: 700px;
-}
-.overlay{
-    background: rgba(0, 0, 0, 0.367);
-    padding: 328px;
-}
-.bannerText{
-    text-align: center;
-    color: white;
-}
-.bannerText h1{
-    font-size: 40px;
-    text-transform: uppercase;
-    margin-bottom:0 50px;
-    line-height: 40px;
-}
-.bannerText p{
-    font-size: 20px;
-    line-height: 25px;
-    padding: 0 200px;
-}
-/* loading effect////////////////////////////// */
-/* Loader Background Overlay */
-/* Fullscreen Loader Container */
-#loader {
+/* css file a jekono jaygay past marlei hobe.// */
+/* mouse follower///////////////////////////////////////// */
+/* 🎯 Mouse Follower (Completely Independent) */
+#mouse-follower {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  background: #fff; /* চাইলে background কালার পাল্টাতে পারো */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
+  width: 15px;      /* আকার */
+  height: 15px;     /* আকার */
+  background: #ff0057;  /* রঙ - এখানে নিজের মতো change করতে পারো */
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;   /* সব কিছুর উপরে দেখাবে */
+  transform: translate(-50%, -50%);
+  transition: background 0.3s ease;
 }
 
-/* তোমার পাঠানো Loader Animation */
-.loader {
-  display: inline-flex;
-  border: 2px solid #000;
-  --c:no-repeat linear-gradient(#000 0 0) 50%;
-  background:
-    var(--c) calc(50% - 5px)/5px 5px,
-    var(--c) calc(50% + 5px)/5px 5px;
+/* চাইলে hover করলে রঙ পাল্টাতে পারো (optional) */
+body:hover #mouse-follower {
+  background: #2a0b51;
 }
-.loader::before,
-.loader::after {
-  content: "12 00 23 40 31 45 60 17 45 32 29 42 50 08 14 07 46 11 03 55";
-  font-size: 30px;
-  font-family: monospace;
-  font-weight: bold;
-  line-height: 1em;
-  height: 1em;
-  width: 2ch;
-  color: #0000;
-  text-shadow: 0 0 0 #000;
-  overflow: hidden;
-  margin: 5px 10px; 
-  animation: l3 1s steps(20) infinite;
-}
-.loader::before {
-  animation-duration: 1.5s;
-}
-@keyframes l3 {
-  100% {text-shadow: 0 -20em 0 #000}
-}
-
-/* loading effect///////////////////////////// */
-
-
-
-
-
-
-
-
-
-
-
-/* banner part end /////////////////////////////////// */
-/* cursor/////////////////////////////// */
-/* Custom Cursor Base */
-
-
-
-/* cursor//////////////////////////////////// */
+/* mouse follower/////////////////////////////////////// */
